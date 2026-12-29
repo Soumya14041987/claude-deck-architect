@@ -23,16 +23,6 @@
     "mermaid"
   ],
   "skills": [
-    "./SKILL.md"
-  ],
-  "commands": {
-    "deck-architect": {
-      "description": "Generate a slide deck on a cloud or agentic AI topic",
-      "script": "scripts/cli.py",
-      "usage": "/deck-architect <topic> [slides] [provider] [level] [format]"
-    }
-  },
-  "engines": {
-    "python": ">=3.9"
-  }
+    "./"
+  ]
 }
